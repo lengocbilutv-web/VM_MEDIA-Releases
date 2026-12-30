@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "version": 1,
+  "product": "vm.music.visualizer",
+  "machine": "360A-5650-B74D-A59E-32B3-8B27-1E3F-5F79",
+  "customer": "Chuong PC",
+  "plan": "forever",
+  "issued": 1798595803,
+  "expires": null,
+  "id": "27546b26-7ae4-4a55-971d-95b7d696775a"
+ },
+ "signature": "+Hvz2vtZZoQKhWpffmtX97SBUrJYJAYRrOvpIEIdL3/f38nvtwfQ+6axZK6DNeVMjJT5DR77IdlEYdFYeL5oBg=="
+}
