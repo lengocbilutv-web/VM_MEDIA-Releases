@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "version": 1,
+  "product": "vm.music.visualizer",
+  "machine": "B6F9-005F-D22C-413E-2FF8-68EF-60FD-C09E",
+  "customer": "NAM",
+  "plan": "forever",
+  "issued": 1798619505,
+  "expires": null,
+  "id": "37cede52-7f32-4c30-8bcc-d413c6953b49"
+ },
+ "signature": "o6LZDcnqu1OJm4+nvtIsXGJObvno1gQwUY//TzOph1+AtNg0f45qR+6lGMWAUj6tasxCF4VJK9P3MHYg29FyDg=="
+}
